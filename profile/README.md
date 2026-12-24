@@ -1,6 +1,6 @@
 # SiriCondos
 
-**Kenya. Beautifully lived.**
+**Africa. Beautifully lived.**
 
 SiriCondos is a premium real estate marketplace that helps people find exceptional homes to rent, buy, and sell across Kenya. We focus on trust, quality, and a seamless experience — for both home seekers and the professionals who make it possible.
 
@@ -14,14 +14,7 @@ SiriCondos is a premium real estate marketplace that helps people find exception
 
 ---
 
-### 🛠️ For the team
 
-The **SiriCondos Administration** workspace is where our internal team manages listings, users, and the marketplace.
-
-> A marketplace built on trust.  
-> The workspace for the people who make SiriCondos a better place to find a home.
-
----
 
 ### 🔗 Links
 
